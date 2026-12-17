@@ -1,0 +1,10 @@
+*.bam
+*.bai
+*.sqn
+__pycache__/
+*.pyc
+work/
+output/
+outputs/
+.pytest_cache/
+.DS_Store

@@ -1,0 +1,4 @@
+source_excel_row	Pool	Species	Reads	Consensus region (OZ333555.1)	Length (nt)	Called (nt)	Concordant both-strand (nt)	Identity (%)	Substitutions with both-strand support	Single-strand variant or no call	% identity to PZ818089 over the same region
+5	23	Aedes triseriatus (recorded in the collection inventory as Ochlerotatus triseriatus)	8	424-967	544	544	435 (484-918)	99.26	G635A, T717C, A752G	G941A (one strand)	99.82
+6	26	Psorophora discolor	8	424-967	544	544	448 (473-920)	99.45	G635A, T717C, A752G	none	99.63
+7	27	Psorophora ferox	8	424-967	544	542	344 (within 567–914)	99.45	G635A, T717C, A752G	424-425 (N)	99.63

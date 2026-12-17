@@ -1,0 +1,9 @@
+{
+  "source": "paper package files, copied unchanged",
+  "files": {
+    "Capsid_reference_proteins.faa": "30a17e5890afb7f1ae3020daa385edcf2cbddfe0b0c227057bb37b056ebd7b89",
+    "Capsid_homology_comparisons.csv": "bea7425f3287135811dbef691e387bbd08f7b86b483e4dde3ab08b0779b95eee",
+    "Capsid_global_alignments.txt": "96fa15752f89e5c5c84f5885464be769168b3af65b1d0f07f3623edf0dee6092",
+    "PZ818089_predicted_capsid.faa": "2299c99787e3e438a62570c74e76135ac80f227161fc26a0e3cbd84667ac122f"
+  }
+}

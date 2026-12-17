@@ -1,0 +1,12 @@
+reference,protein_accession,reference_status,length_aa,identical_residues,alignment_columns,identity_percent,query_paired_coverage_percent,reference_source
+"Aedes albopictus C6/36 cell densovirus non-structural protein 1, non-structural protein 2, and capsid protein genes, complete cds",AAP78909.1,intact annotated ATG-to-stop capsid CDS,356,324,358,90.502793,99.439776,AY310877.1
+"Aedes albopictus densovirus isolate NC01_L3_1_trimmed_contig_5889-RC, complete genome",AYH52680.1,intact annotated ATG-to-stop capsid CDS,356,319,358,89.106145,99.439776,MH550148.1
+Aedes albopictus densovirus 2 DNA,NP_694829.3,fuzzy N-terminal annotation; exclude from intact-ORF benchmark,363,323,366,88.251366,99.159664,NC_004285.1
+"Haemagogus equinus densovirus nonstructural protein 1, nonstructural protein 2, and capsid protein genes, complete cds",AAT35225.1,intact annotated ATG-to-stop capsid CDS,356,326,358,91.061453,99.439776,AY605055.1
+"Aedes aegypti densovirus 2 strain 0814616, complete genome",YP_002854231.1,intact annotated ATG-to-stop capsid CDS,358,278,359,77.437326,99.719888,NC_012636.1
+"Anopheles gambiae densonucleosis virus, complete genome",YP_002265408.1,intact annotated ATG-to-stop capsid CDS,356,280,359,77.994429,99.159664,NC_011317.1
+"Aedes vexans densovirus isolate Koltsovo/AVD/2019, complete genome",UTQ11534.1,intact annotated ATG-to-stop capsid CDS,358,286,359,79.665738,99.719888,MW736898.1
+"Aedes albopictus densovirus 5 strain GZ05, complete genome",APA19413.1,intact annotated ATG-to-stop capsid CDS,358,304,359,84.679666,99.719888,KX603698.1
+"Mosquito densovirus HB-3, partial genome",AJI02599.1,intact annotated ATG-to-stop capsid CDS,356,292,359,81.337047,99.159664,KM975734.1
+"Culex pipiens densovirus 3 strain NS9, genomic sequence",OZ333555.1 independently translated,independently translated ATG-to-stop ORF; deposited CDS remains fuzzy and /pseudo,357,355,357,99.439776,100.0,OZ333555.1
+Reviewed Aedes albopictus densovirus capsid,Q90187,Reviewed UniProtKB/Swiss-Prot M-start protein,355,323,358,90.22346368715084,99.15966386554622,https://rest.uniprot.org/uniprotkb/Q90187.txt

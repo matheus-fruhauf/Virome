@@ -1,0 +1,278 @@
+# Parameters and thresholds of every stage, as implemented in scripts/.
+analysis: vOTU_consolidation_MIUViG
+environment: virome_reanalysis_20260726
+
+standard:
+  name: MIUViG (Minimum Information about an Uncultivated Virus Genome)
+  reference: Roux et al., Nature Biotechnology 37:29-37, 2019
+  note: >
+    The operational thresholds are adapted from MIUViG. The implementation
+    uses BLAST integer qcovs and selected HSP identities rather than average
+    nucleotide identity across the complete aligned region. It does not
+    establish species membership.
+
+inputs:
+  contig_catalog: ARTICLE_CONTIG_ROLES_20260729.tsv
+  dna_best_hits: DEFINITIVE_DNA_CONTIG_ASSIGNMENTS_20260729.tsv
+  rna_best_hits: table1_build_20260730/rnaviralSPAdes_blastn_best_hit_per_contig.tsv
+  submission_id_map: NCBI_GENBANK_CONTIG_PREP_GT10X_2026-08-04/selected_contigs_gt10x.tsv
+  contig_sequences: NCBI_GENBANK_CONTIG_PREP_GT10X_2026-08-04/contigs_gt10x_for_sp_genbank.fsa
+  all_vs_all_blastn: 07_article_contig_overlap_map_retry1/all_vs_all.blastn.tsv
+  reads: R1.clean.fastq.gz, R2.clean.fastq.gz (5416552 pairs)
+
+# Read filtering, assembly and viral screening; see docs/REPRODUCTION.md.
+step_00_read_filtering:
+  tool: fastp
+  version: 1.3.5
+  date: 2026-07-26
+  raw_reads: SRA SRR39998430 (BioProject PRJNA1507280, BioSample SAMN62159753)
+  parameters: >-
+    --detect_adapter_for_pe --trim_poly_g --poly_g_min_len 10 --cut_tail
+    --cut_tail_window_size 4 --cut_tail_mean_quality 20
+    --qualified_quality_phred 20 --unqualified_percent_limit 40
+    --n_base_limit 5 --length_required 50 --correction --thread 16
+  adapters_detected: Illumina TruSeq
+  raw_read_pairs: 7273091
+  read_pairs_retained: 5416552
+
+step_01_assembly:
+  spades_version: 4.3.0
+  error_correction:
+    tool: metaviralspades.py --only-error-correction
+    note: BayesHammer error correction of the filtered reads.
+  dna_primary:
+    tool: spades.py --only-assembler
+    kmers: [21, 33, 55, 77, 99, 127]
+    cov_cutoff: 5
+    input: BayesHammer-corrected reads (corrected.yaml)
+    contigs_assembled: 43143
+    yields: 60 catalogue contigs, strategy DNA_primary_SPAdes_cov5
+  rna_viral:
+    tool: rnaviralspades.py
+    kmers: [21, 49, 73]
+    kmers_note: >
+      Tool defaults for this read length, present as the K21, K49 and K73
+      directories of the assembly and stated in Supplementary Methods S2.1.
+      The script does not pass -k.
+    input: filtered reads
+    contigs_assembled: 401809
+    yields: 28 catalogue contigs, strategy RNA_oriented_rnaviralSPAdes
+  assembler_note: >
+    A metaSPAdes assembly (spades.py --meta) produces a different contig set
+    and does not yield the catalogue contigs.
+  verification: >
+    scripts/01_check_assembly_contigs.py requires the 88 catalogue contigs to be
+    present and the 79 selected sequences to be identical base by base.
+
+step_02_viral_screening:
+  note: >
+    The two branches were run independently, with the parameters below.
+  databases:
+    nt_viruses:
+      name: Viruses nt (BLAST DB v5)
+      date: 2026-07-06
+      sequences: 12140557
+      total_bases: 256124447109
+    refseq_viral_protein:
+      format: DIAMOND .dmnd
+      date: 2026-05-19
+  dna_branch:
+    tool: blastn 2.17.0+
+    task: megablast
+    min_contig_length_nt: 500
+    contigs_screened: 9298
+    evalue: 1e-10
+    max_target_seqs: 10
+    max_hsps: 5
+    assignment_rule: one_contig_one_virus_multiple_contigs_per_virus_allowed
+    phage_rule: exclude_entire_contig_when_top_hit_is_phage_or_phage_like
+  rna_branch:
+    min_contig_length_nt: 500
+    dereplication: seqkit rmdup --by-seq (0 records removed)
+    contigs_screened: 19115
+    blastn:
+      tool: blastn 2.17.0+
+      task: megablast
+      evalue: 1e-5
+      max_target_seqs: 10
+      max_hsps: 10
+    diamond:
+      tool: diamond 2.2.2
+      mode: blastx
+      sensitivity: --sensitive
+      evalue: 1e-5
+      max_target_seqs: 10
+  seqkit_version: 2.13.0
+  protein_screening_getorf_blastp:
+    note: >
+      Protein-level screen described in Supplementary Methods S2.2.
+    getorf:
+      tool: EMBOSS getorf 6.6.0.0
+      parameters: -find 1 -minsize 240
+      minsize_unit: nucleotides
+    diamond_blastp:
+      tool: diamond 2.2.2
+      parameters: >-
+        --sensitive --evalue 1e-5 --max-target-seqs 10 --max-hsps 3
+        --block-size 1 --index-chunks 4
+  phage_exclusion:
+    taxid: 38018
+    name: Bacteriophage sp.
+    applied_at: curation of the screening output
+    note: >
+      The taxid does not circumscribe every bacteriophage, so phage and
+      phage-like best hits were excluded as a curation rule over the screening
+      output. No contig with a phage or phage-like best hit entered the
+      88-contig catalogue.
+  manual_curation: >
+    The step from the best-hit tables to the 88-contig catalogue applies
+    curated decisions, recorded in data/checkpoint/.
+
+step_03_candidate_mapping:
+  purpose: depths that feed the 10x eligibility filter
+  bowtie2_version: 2.5.5
+  bowtie2_parameters: --very-sensitive --no-unal
+  samtools_version: 1.23.1
+  mapq_filter: samtools view -q 20 -F 2308
+  depth: samtools depth -aa
+  read_pairs_mapped: 5416552
+  overall_alignment_rate_percent: 3.54
+
+step_1_eligibility:
+  assembly_strategies: [DNA_primary_SPAdes_cov5, RNA_oriented_rnaviralSPAdes]
+  min_mean_depth_mapq20: 10
+  comparison: greater_than
+  note: No candidate is exactly 10x; final retention uses greater_than_or_equal.
+  contigs_in: 79
+
+step_2_dereplication:
+  method: connected_components_over_pairwise_overlap
+  min_coverage_shorter_percent: 85
+  min_identity_percent: 95
+  coverage_metric: BLAST_integer_qcovs_for_shorter_sequence
+  identity_metric: maximum_of_highest_bitscore_HSP_identities_from_each_direction
+  note: >
+    Applied to all pairs. BLAST qcovs is the reported integer union coverage
+    of a query against a subject. One 1926/2277-nt overlap measures 84.585%
+    before rounding, is reported as qcovs=85 and is retained.
+
+step_3_terminal_tiling:
+  min_overlap_nt: 128
+  min_identity_percent: 99.0
+  terminal_slack_nt: 30
+  max_global_coverage_shorter_percent: 50
+  scope: between_component_representatives_only
+  mismatch_tolerance_percent: 1
+  rationale: >
+    The minimum overlap exceeds the largest assembly k-mer (127 nt). This is
+    a conservative operational criterion; overlap alone does not prove
+    biological continuity. The code skips pairs whose shorter-sequence qcovs
+    is at least 50.
+
+step_4_strand_normalization:
+  reference: longest_member_of_the_component
+  method: spanning_tree_with_xor_of_the_flips
+
+step_5_member_classification:
+  contained_min_qcovs_percent: 90
+  contained_action: dropped
+  extending_action: included_in_the_consensus
+
+step_6_alignment:
+  tool: mafft
+  parameters: --auto
+  direct_terminal_join: >
+    A qualifying terminal pair is joined directly before alignment. GRP13 uses
+    a 532-nt terminal overlap, and the joined sequence passes through as a
+    single record without MAFFT. Other multi-sequence inputs use MAFFT. The
+    four extending members are distinct from this one direct join.
+
+step_7_consensus:
+  rule: majority_base_per_column
+  tie_break: base_of_the_representative_contig
+  undetermined_output: N
+
+step_8_polish:
+  bowtie2: --very-sensitive --no-unal --threads 12
+  samtools_sort: -@ 4 -m 2G
+  bcftools_mpileup: -q 20 -Q 20 -a FORMAT/DP,FORMAT/AD
+  bcftools_call: --ploidy 1 -mv
+  bcftools_filter: 'QUAL>=30 && FORMAT/DP>=10'
+  bcftools_consensus: applied_to_the_initial_consensus
+
+step_9_terminal_correction:
+  common_tag_forward: TGGTGTGTTGGGTGTGTTTCTGAAG
+  common_tag_reverse: CTTCAGAAACACACCCAACACACCA
+  max_mismatches: 3
+  terminal_window_nt: 10
+  max_iterations: 20
+  min_terminal_depth: 5
+  note: >
+    This 5x terminal-trimming step is applied to all sequences. It is distinct
+    from the selective post-mapping corrections described below.
+
+step_10_coverage_metrics:
+  design: one_competitive_mapping_against_the_dereplicated_set
+  bowtie2: --very-sensitive --no-unal --threads 12
+  mode: end-to-end
+  alignment_filter: MAPQ>=20, primary (samtools view -q 20 -F 2308)
+  reported_per_sequence:
+    - length_nt
+    - mean_depth_mapq20
+    - median_depth_mapq20
+    - breadth_1x_percent
+    - breadth_5x_percent
+    - breadth_10x_percent
+    - breadth_20x_percent
+    - primary_mapq20_reads
+    - proper_pairs_percent
+  rationale: >
+    Consolidation precedes competitive mapping to reduce ambiguity among
+    near-identical sequences. Shared local regions can still give ambiguous
+    alignments, and end-to-end mapping excludes reads crossing a retained
+    sequence boundary.
+
+step_11_inclusion:
+  min_mean_depth_mapq20: 10
+  procedure: >
+    Sequences with a mean depth below the threshold are removed and the
+    competitive mapping is repeated until every retained sequence passes.
+  support_classes:
+    strong: breadth_1x>=95 and breadth_10x>=80 and mean_depth>=10 and proper_pairs>=50
+    moderate: breadth_1x>=80 and breadth_5x>=50 and mean_depth>=5
+    below_threshold: none of the above
+
+step_12_validation:
+  acceptance_test: no_distinct_pair_with_shorter_qcovs_at_least_85_and_selected_HSP_identity_at_least_95
+  blastn: -task blastn -word_size 7 -dust no -evalue 1e-10
+  markers_checked: [NS1_759aa, RdRP_328aa]
+  implementation: >
+    scripts/10_annotate.sh runs the all-versus-all search and calls
+    scripts/check_final_dereplication.py, which applies the acceptance test and
+    propagates a failure as a nonzero exit status.
+
+post_mapping_corrections:
+  input: data/results/final_set.fasta
+  depth: data/results/final_mapping.mapq20.depth.tsv
+  scope: ten_newly_reported_records
+  zero_depth_terminal_trims: 5
+  zero_depth_bases_removed: 226
+  curated_junction_group: Contig_consensus_grp_12_PX613663_1
+  curated_retained_interval_1based_inclusive: [307, 1522]
+  curated_bases_removed: 306
+  explicit_unchanged_record: QB375972
+  exception_note: >
+    QB375972 retains its one zero-depth terminal base and was deposited at its
+    full 564 nt. Records carrying earlier accessions are outside the scope of
+    these corrections.
+  output_orientation: manifest_strand_relative_to_input_final_set
+  manifest: data/provenance/final_sequence_manifest.tsv
+  deposited_records: 41
+  deposited_total_nt: 73361
+
+taxonomy:
+  policy: >
+    The organism name is taken from the best BLASTN hit, kept at the broadest
+    taxonomic rank that the hit supports (for example Riboviria sp.,
+    Densovirinae sp.). No species assignment is declared.
+  distinguishing_field: isolate

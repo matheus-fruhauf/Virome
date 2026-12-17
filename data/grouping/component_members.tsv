@@ -1,0 +1,80 @@
+virus_id	representative	contig_id	length_nt	role	identity_vs_rep	coverage_shorter_percent	self_coverage_percent	reverse_complemented	reference_accession_own	entity_own
+GRP01_PX613665_1	RNA_rnaviral_Contig_250_length_9793_cov_665.108848	Contig_329_length_9708_cov_114.294333	9708	dropped_contained	99.823	99.000	99.000	no	PX613665.1	New Brunswick picoRNA-like virus
+GRP01_PX613665_1	RNA_rnaviral_Contig_250_length_9793_cov_665.108848	RNA_rnaviral_Contig_250_length_9793_cov_665.108848	9793	representative				no	PX613665.1	New Brunswick picoRNA-like virus
+GRP02_KX883686_1	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	Contig_471_length_6607_cov_120.135648	6607	dropped_contained	99.924	99.000	99.000	yes	KX883911.1	Hubei picorna-like virus 62 complex
+GRP02_KX883686_1	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	Contig_2392_length_1309_cov_268.533841	1309	dropped_contained	100.000	98.000	98.000	yes	KX883911.1	Hubei picorna-like virus 62 complex
+GRP02_KX883686_1	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	Contig_2829_length_1053_cov_18.033477	1053	dropped_contained	97.721	100.000	100.000	yes	KX883911.1	Hubei picorna-like virus 62 complex
+GRP02_KX883686_1	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	Contig_3134_length_935_cov_294.698020	935	dropped_contained	100.000	100.000	100.000	yes	KX883911.1	Hubei picorna-like virus 62 complex
+GRP02_KX883686_1	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	Contig_4549_length_683_cov_8.915468	683	dropped_contained	95.194	94.000	94.000	yes	KX883686.1	Hubei picorna-like virus 62 complex
+GRP02_KX883686_1	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	Contig_7796_length_533_cov_1.472906	533	merged_extends	99.059	89.000	89.000	yes	KX883686.1	Hubei picorna-like virus 62 complex
+GRP02_KX883686_1	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	RNA_rnaviral_Contig_281_length_9063_cov_890.184983	9063	representative				no	KX883686.1	Hubei picorna-like virus 62 complex
+GRP03_MN661018_1	Contig_517_length_5990_cov_10.850247	RNA_rnaviral_Contig_578_length_5861_cov_67.309433	5861	dropped_contained	99.881	100.000	100.000	yes	MN661018.1	Culex phasma-like virus
+GRP03_MN661018_1	Contig_517_length_5990_cov_10.850247	Contig_517_length_5990_cov_10.850247	5990	representative				no	MN661018.1	Culex phasma-like virus
+GRP04_PP066140_1	Contig_852_length_3946_cov_3.789736	RNA_rnaviral_Contig_1788_length_2551_cov_31.769169	2551	dropped_contained	99.452	100.000	100.000	yes	PP066140.1	XiangYun toti-like virus 6 complex
+GRP04_PP066140_1	Contig_852_length_3946_cov_3.789736	Contig_6962_length_557_cov_2.653488	557	dropped_contained	97.925	95.000	95.000	yes	OP264907.1	XiangYun toti-like virus 6 complex
+GRP04_PP066140_1	Contig_852_length_3946_cov_3.789736	Contig_852_length_3946_cov_3.789736	3946	representative				no	PP066140.1	XiangYun toti-like virus 6 complex
+GRP05_MW434930_1	Contig_858_length_3924_cov_5.270477	RNA_rnaviral_Contig_1635_length_2726_cov_38.955522	2726	dropped_contained	99.926	99.000	99.000	no	PP076510.1	Hubei mosquito virus 4
+GRP05_MW434930_1	Contig_858_length_3924_cov_5.270477	Contig_858_length_3924_cov_5.270477	3924	representative				no	MW434930.1	Hubei mosquito virus 4
+GRP06_OZ333555_1	Contig_976_length_3516_cov_6.402479	RNA_rnaviral_Contig_2038_length_2277_cov_38.661978	2277	merged_extends	99.948	85.000	85.000	no	OZ333555.1	Culex pipiens densovirus 3
+GRP06_OZ333555_1	Contig_976_length_3516_cov_6.402479	RNA_rnaviral_Contig_5023_length_949_cov_19.366438	949	dropped_contained	100.000	97.000	97.000	no	OZ333555.1	Culex pipiens densovirus 3
+GRP06_OZ333555_1	Contig_976_length_3516_cov_6.402479	Contig_976_length_3516_cov_6.402479	3516	representative				no	OZ333555.1	Culex pipiens densovirus 3
+GRP07_OR871318_1	Contig_1016_length_3413_cov_13.007912	Contig_1016_length_3413_cov_13.007912	3413	representative				no	OR871318.1	Hubei picorna-like virus 62 complex
+GRP08_PX597330_1	Contig_1145_length_3001_cov_44.655184	RNA_rnaviral_Contig_1584_length_2787_cov_273.078850	2787	dropped_contained	99.462	100.000	100.000	yes	PX597330.1	Marma virus
+GRP08_PX597330_1	Contig_1145_length_3001_cov_44.655184	Contig_1145_length_3001_cov_44.655184	3001	representative				no	PX597330.1	Marma virus
+GRP09_MN661019_1	RNA_rnaviral_Contig_2034_length_2282_cov_939.616116	Contig_1717_length_1974_cov_156.817001	1974	dropped_contained	99.893	97.000	97.000	no	PX666096.1	Culex phasma-like virus
+GRP09_MN661019_1	RNA_rnaviral_Contig_2034_length_2282_cov_939.616116	RNA_rnaviral_Contig_2034_length_2282_cov_939.616116	2282	representative				no	MN661019.1	Culex phasma-like virus
+GRP10_MF176373_1	RNA_rnaviral_Contig_2309_length_2007_cov_614.422958	Contig_1766_length_1910_cov_101.357824	1910	dropped_contained	99.208	99.000	99.000	no	PX666095.1	Culex phasma-like virus
+GRP10_MF176373_1	RNA_rnaviral_Contig_2309_length_2007_cov_614.422958	RNA_rnaviral_Contig_2309_length_2007_cov_614.422958	2007	representative				no	MF176373.1	Culex phasma-like virus
+GRP11_PQ220305_1	Contig_1698_length_2004_cov_4.833777	RNA_rnaviral_Contig_2357_length_1972_cov_22.716166	1972	dropped_contained	99.949	99.000	99.000	yes	PQ220305.1	Culex Iflavi-like virus 4
+GRP11_PQ220305_1	Contig_1698_length_2004_cov_4.833777	Contig_1698_length_2004_cov_4.833777	2004	representative				no	PQ220305.1	Culex Iflavi-like virus 4
+GRP12_PX613663_1	RNA_rnaviral_Contig_2589_length_1803_cov_8.931792	Contig_3221_length_907_cov_3.684615	907	dropped_contained	99.884	95.000	95.000	no	PX613663.1	Culex pipiens-associated Tunisia virus
+GRP12_PX613663_1	RNA_rnaviral_Contig_2589_length_1803_cov_8.931792	RNA_rnaviral_Contig_2589_length_1803_cov_8.931792	1803	representative				no	PX613663.1	Culex pipiens-associated Tunisia virus
+GRP13_OM817538_1	Contig_1890_length_1753_cov_43.803813	RNA_rnaviral_Contig_3771_length_1221_cov_357.855401	1221	merged_extends	99.436	43.571	44.000	yes	MW434133.1	Culex-associated Luteo-like virus
+GRP13_OM817538_1	Contig_1890_length_1753_cov_43.803813	Contig_1890_length_1753_cov_43.803813	1753	representative				no	OM817538.1	Culex-associated Luteo-like virus
+GRP14_PZ132424_1	Contig_2036_length_1603_cov_3.365854	RNA_rnaviral_Contig_2905_length_1602_cov_16.419882	1602	dropped_contained	100.000	99.000	99.000	no	PZ132424.1	Barstukas virus
+GRP14_PZ132424_1	Contig_2036_length_1603_cov_3.365854	Contig_2036_length_1603_cov_3.365854	1603	representative				no	PZ132424.1	Barstukas virus
+GRP15_MW434128_1	RNA_rnaviral_Contig_2947_length_1572_cov_511.871915	Contig_2536_length_1213_cov_16.125230	1213	dropped_contained	100.000	100.000	100.000	no	MW434128.1	Culex-associated Luteo-like virus
+GRP15_MW434128_1	RNA_rnaviral_Contig_2947_length_1572_cov_511.871915	Contig_5544_length_615_cov_5.918033	615	dropped_contained	95.987	97.000	97.000	no	MW434125.1	Culex-associated Luteo-like virus
+GRP15_MW434128_1	RNA_rnaviral_Contig_2947_length_1572_cov_511.871915	Contig_8191_length_523_cov_291.661616	523	merged_extends	99.781	87.000	87.000	no	MW434124.1	Culex-associated Luteo-like virus
+GRP15_MW434128_1	RNA_rnaviral_Contig_2947_length_1572_cov_511.871915	RNA_rnaviral_Contig_2947_length_1572_cov_511.871915	1572	representative				no	MW434128.1	Culex-associated Luteo-like virus
+GRP16_BK059431_1	Contig_2349_length_1345_cov_58.135468	RNA_rnaviral_Contig_3482_length_1329_cov_297.820860	1329	dropped_contained	98.810	100.000	100.000	no	BK059431.1	Aedes partiti-like virus 1
+GRP16_BK059431_1	Contig_2349_length_1345_cov_58.135468	Contig_2349_length_1345_cov_58.135468	1345	representative				no	BK059431.1	Aedes partiti-like virus 1
+GRP17_PX613663_1	Contig_2364_length_1334_cov_1.352941	Contig_2364_length_1334_cov_1.352941	1334	representative				no	PX613663.1	Culex pipiens-associated Tunisia virus
+GRP18_PQ220305_1	Contig_2417_length_1289_cov_7.821859	Contig_2417_length_1289_cov_7.821859	1289	representative				no	PQ220305.1	Culex Iflavi-like virus 4
+GRP19_PP066140_1	Contig_2463_length_1259_cov_1.944346	Contig_2463_length_1259_cov_1.944346	1259	representative				no	PP066140.1	XiangYun toti-like virus 6 complex
+GRP20_OM817547_1	Contig_3003_length_978_cov_4.780259	RNA_rnaviral_Contig_5234_length_920_cov_23.872491	920	dropped_contained	99.777	97.000	97.000	no	OM817547.1	Partitivirus-like Culex mosquito virus
+GRP20_OM817547_1	Contig_3003_length_978_cov_4.780259	Contig_3003_length_978_cov_4.780259	978	representative				no	OM817547.1	Partitivirus-like Culex mosquito virus
+GRP21_HQ335042_1	RNA_rnaviral_Contig_4835_length_976_cov_16.629014	Contig_3496_length_835_cov_4.892655	835	dropped_contained	99.259	97.000	97.000	no	HQ335042.1	Mosquito circovirus
+GRP21_HQ335042_1	RNA_rnaviral_Contig_4835_length_976_cov_16.629014	RNA_rnaviral_Contig_4835_length_976_cov_16.629014	976	representative				no	HQ335042.1	Mosquito circovirus
+GRP22_MW434589_1	RNA_rnaviral_Contig_5220_length_922_cov_5.452297	Contig_6258_length_584_cov_2.717724	584	dropped_contained	100.000	96.000	96.000	yes	MW434589.1	Culex Bunyavirus 2
+GRP22_MW434589_1	RNA_rnaviral_Contig_5220_length_922_cov_5.452297	RNA_rnaviral_Contig_5220_length_922_cov_5.452297	922	representative				no	MW434589.1	Culex Bunyavirus 2
+GRP23_OM817542_1	Contig_3201_length_912_cov_6.184713	Contig_3201_length_912_cov_6.184713	912	representative				no	OM817542.1	Hubei mosquito virus 4
+GRP24_PQ220305_1	Contig_3249_length_897_cov_1.941558	Contig_3249_length_897_cov_1.941558	897	representative				no	PQ220305.1	Culex Iflavi-like virus 4
+GRP25_PP946286_1	Contig_3268_length_891_cov_13.282723	RNA_rnaviral_Contig_6034_length_830_cov_89.428005	830	dropped_contained	100.000	97.000	97.000	no	PP946286.1	Marma virus
+GRP25_PP946286_1	Contig_3268_length_891_cov_13.282723	Contig_3268_length_891_cov_13.282723	891	representative				no	PP946286.1	Marma virus
+GRP26_MN013393_1	Contig_3341_length_871_cov_1.795699	RNA_rnaviral_Contig_6145_length_821_cov_7.001337	821	dropped_contained	99.014	99.000	99.000	yes	MN013393.1	Guadeloupe Culex rhabdovirus
+GRP26_MN013393_1	Contig_3341_length_871_cov_1.795699	Contig_3341_length_871_cov_1.795699	871	representative				no	MN013393.1	Guadeloupe Culex rhabdovirus
+GRP27_LC770119_1	RNA_rnaviral_Contig_5705_length_860_cov_6.090216	Contig_3391_length_860_cov_1.851296	860	dropped_contained	100.000	100.000	100.000	yes	LC770119.1	Barstukas virus
+GRP27_LC770119_1	RNA_rnaviral_Contig_5705_length_860_cov_6.090216	RNA_rnaviral_Contig_5705_length_860_cov_6.090216	860	representative				no	LC770119.1	Barstukas virus
+GRP28_OQ915867_1	Contig_3407_length_855_cov_12.956044	RNA_rnaviral_Contig_6162_length_819_cov_59.765416	819	dropped_contained	98.123	96.000	96.000	yes	PX095264.1	Aedes partiti-like virus 1
+GRP28_OQ915867_1	Contig_3407_length_855_cov_12.956044	Contig_3407_length_855_cov_12.956044	855	representative				no	OQ915867.1	Aedes partiti-like virus 1
+GRP29_PX613663_1	Contig_3647_length_798_cov_1.971684	Contig_3647_length_798_cov_1.971684	798	representative				no	PX613663.1	Culex pipiens-associated Tunisia virus
+GRP30_LC770120_1	Contig_3729_length_785_cov_1.227964	Contig_3729_length_785_cov_1.227964	785	representative				no	LC770120.1	Barstukas virus
+GRP31_NC_040832_1	Contig_3812_length_771_cov_3.937888	Contig_3812_length_771_cov_3.937888	771	representative				no	NC_040832.1	Culex Iflavi-like virus 4
+GRP32_MW434550_1	RNA_rnaviral_Contig_7721_length_717_cov_17.090062	Contig_4201_length_717_cov_5.676271	717	dropped_contained	100.000	100.000	100.000	yes	MW434550.1	Culex Bunyavirus 2
+GRP32_MW434550_1	RNA_rnaviral_Contig_7721_length_717_cov_17.090062	RNA_rnaviral_Contig_7721_length_717_cov_17.090062	717	representative				no	MW434550.1	Culex Bunyavirus 2
+GRP33_OM817547_1	Contig_4242_length_712_cov_2.856410	Contig_4242_length_712_cov_2.856410	712	representative				no	OM817547.1	Partitivirus-like Culex mosquito virus
+GRP34_OR479697_1	Contig_4287_length_709_cov_3.912371	Contig_4287_length_709_cov_3.912371	709	representative				no	OR479697.1	Guadeloupe Culex rhabdovirus
+GRP35_MH188052_1	Contig_4289_length_709_cov_2.469072	Contig_4289_length_709_cov_2.469072	709	representative				no	MH188052.1	Culex Bunyavirus 2
+GRP36_PP946286_1	Contig_4604_length_678_cov_132.328494	Contig_4604_length_678_cov_132.328494	678	representative				no	PP946286.1	Marma virus
+GRP37_PX613663_1	Contig_4852_length_658_cov_7.647834	Contig_4852_length_658_cov_7.647834	658	representative				no	PX613663.1	Culex pipiens-associated Tunisia virus
+GRP38_PQ220305_1	Contig_4956_length_650_cov_3.699809	Contig_4956_length_650_cov_3.699809	650	representative				no	PQ220305.1	Culex Iflavi-like virus 4
+GRP39_PZ132214_1	RNA_rnaviral_Contig_9549_length_645_cov_14.176573	Contig_5028_length_645_cov_4.602317	645	dropped_contained	99.690	100.000	100.000	yes	PZ132214.1	Wenzhou sobemo-like virus 4
+GRP39_PZ132214_1	RNA_rnaviral_Contig_9549_length_645_cov_14.176573	RNA_rnaviral_Contig_9549_length_645_cov_14.176573	645	representative				no	PZ132214.1	Wenzhou sobemo-like virus 4
+GRP40_PQ220305_1	Contig_5519_length_616_cov_6.817996	Contig_5519_length_616_cov_6.817996	616	representative				no	PQ220305.1	Culex Iflavi-like virus 4
+GRP41_PV585584_1	Contig_5981_length_595_cov_1.382479	Contig_5981_length_595_cov_1.382479	595	representative				no	PV585584.1	Culex phasma-like virus
+GRP42_MN013392_1	Contig_6620_length_568_cov_2.229025	Contig_6620_length_568_cov_2.229025	568	representative				no	MN013392.1	Guadeloupe Culex rhabdovirus
+GRP43_PZ132214_1	Contig_6867_length_560_cov_4.041570	Contig_6867_length_560_cov_4.041570	560	representative				no	PZ132214.1	Wenzhou sobemo-like virus 4
+GRP44_OL700195_1	Contig_6871_length_560_cov_2.454965	Contig_6871_length_560_cov_2.454965	560	representative				no	OL700195.1	XiangYun toti-like virus 6 complex
+GRP45_MW434978_1	Contig_7388_length_544_cov_2.760192	Contig_7388_length_544_cov_2.760192	544	representative				no	MW434978.1	Culex pipiens-associated Tunisia virus
+GRP46_PV585562_1	Contig_8642_length_513_cov_2.199482	Contig_8642_length_513_cov_2.199482	513	representative				no	PV585562.1	Guadeloupe Culex rhabdovirus

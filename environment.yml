@@ -1,0 +1,31 @@
+# Analysis tools and Python dependencies of the workflow.
+# scripts/verify.sh needs only the Python standard library; see
+# environment-checkpoint.yml for that minimal environment.
+name: virome
+channels: [conda-forge, bioconda, defaults]
+dependencies:
+  - python=3.13
+  - fastp=1.3.5
+  - seqkit=2.13.0
+  - spades=4.3.0
+  - blast=2.17.0
+  - diamond=2.2.2
+  - emboss=6.6.0
+  - mafft=7.526
+  - bowtie2=2.5.5
+  - samtools=1.23.1
+  - bcftools=1.23.1
+  - clustalo=1.2.4
+  - raxml=8.2.12
+  - mrbayes=3.2.7
+  - hmmer
+  - openpyxl
+  - biopython>=1.87
+  - matplotlib
+  - pillow
+  - python-docx
+  - gawk
+# Supplementary Methods S4.3 report Biopython 1.87 for the Sanger analysis and
+# S2.6 reports 1.88 for the CDS and capsid comparisons.
+# The 8-process Bayesian run requires an MPI-enabled MrBayes build and a
+# compatible mpirun installation, which are installed separately.

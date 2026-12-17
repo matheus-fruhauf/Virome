@@ -1,0 +1,6 @@
+# Minimal environment for scripts/verify.sh.
+name: virome-checkpoint
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10

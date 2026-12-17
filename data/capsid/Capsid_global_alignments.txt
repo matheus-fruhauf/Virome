@@ -1,0 +1,353 @@
+PZ818089 predicted capsid comparisons
+11 December 2026
+
+Query is the 357-aa PZ818089 capsid translated from nt 2282–3355, including its terminal stop in the nucleotide CDS. Stop symbols were excluded from the protein alignments.
+Global pairwise alignment used Biopython 1.88, BLOSUM62, gap opening -10 and extension -0.5, including terminal penalties. Percent identity uses all alignment columns including gaps.
+
+Comparator qualifications
+OZ333555.1 is an independently translated 357-aa ATG-to-first-stop ORF from genomic nt 2437–3510. Its deposited capsid feature is partial and /pseudo.
+NC_004285.1 / NP_694829.3 is retained only as a diagnostic fuzzy N-terminal hypothetical CDS. It is excluded from the intact-ORF benchmark. The reviewed UniProt Q90187 capsid is supplied separately.
+Eight other annotated capsid CDSs pass intact ATG-to-stop translation checks.
+
+Ten GenBank-based comparisons follow. The reviewed UniProt Q90187 comparison is the final alignment.
+
+AY310877.1 {'nucleotide_accession': 'AY310877.1', 'description': 'Aedes albopictus C6/36 cell densovirus non-structural protein 1, non-structural protein 2, and capsid protein genes, complete cds', 'protein_accession': 'AAP78909.1', 'annotated_product': 'capsid protein', 'protein_length_aa': 356, 'reference_cds_start': 2559, 'reference_cds_end_including_stop': 3629, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2558:3629](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 324, 'alignment_columns': 358, 'paired_residues': 355, 'gap_columns': 3, 'identity_percent_all_columns': 90.502793, 'identity_percent_paired_residues': 91.267606, 'query_residues_paired': 355, 'query_coverage_paired_percent': 99.439776, 'reference_coverage_paired_percent': 99.719101, 'similarity_score': 1719.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': '6bebd849e5a94140135e95884a29564baefd7c1e10c596143bfa30ddf0b8a3ee', 'reference_genome_sha256': 'd43126b03565d5fa519c737227d9b1a11ba1bd64b3789896f16439f137753d07', 'reference_last_25_aa': 'QTIQLPQVAATNGIVACMPYEINTQ', 'reference_first_20_aa': 'MADSTTMDHDGRGTKRKREA'}
+target            0 MADSTTMDHDGRGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKGNH
+                  0 ||||||||||||||||||||.|--|||||.|||||||||||||||||||.||||.|||||
+query             0 MADSTTMDHDGRGTKRKREADG--GSGQGVGKGNSNAVKEGYGPNITEMIPRNIFNKGNH
+
+target           60 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVALG
+                 60 ||||||||||||||||||||||||||||||||||||||||.|..||||||||||||||||
+query            58 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTEIESNQSINIMKALNAVALG
+
+target          120 VTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAATGP
+                120 |||||||||||||.|||||||||||||||||||||||||||||||||||||||.||||||
+query           118 VTWIKGEITFEVYSVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLATVAATGP
+
+target          180 LAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYLIP
+                180 ||||||||.||||.|||||||||||||||||||.||||.|||||||.|||||.|||.|||
+query           178 LAQQTTQTLLFNAHNDRYTKYELPQRNQYTREINFQQLTNNYMWRPLDISAVHNFRCLIP
+
+target          240 MAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETGFM
+                240 |.|||||||..|.|||||||||||||||||||.|||||||||||||||||||||||||.|
+query           238 MSEGVYTTTTPNLRQTEFTDETTAYATSGATTKQTLFRNRTSYPRMHLAQPQVPDETGYM
+
+target          300 KFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT-
+                300 |||||||||||||||.||||||||.|.||||.|||..|||||||.|||.||||||.|-
+query           298 KFRYQVRMSTKLHLNFHMYPDYATNNSLEYMQRQTIQLPQVAATNGIVACMPYEINTQ
+
+target          357
+                358
+query           356
+
+
+MH550148.1 {'nucleotide_accession': 'MH550148.1', 'description': 'Aedes albopictus densovirus isolate NC01_L3_1_trimmed_contig_5889-RC, complete genome', 'protein_accession': 'AYH52680.1', 'annotated_product': 'VP protein', 'protein_length_aa': 356, 'reference_cds_start': 2504, 'reference_cds_end_including_stop': 3574, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2503:3574](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 319, 'alignment_columns': 358, 'paired_residues': 355, 'gap_columns': 3, 'identity_percent_all_columns': 89.106145, 'identity_percent_paired_residues': 89.859155, 'query_residues_paired': 355, 'query_coverage_paired_percent': 99.439776, 'reference_coverage_paired_percent': 99.719101, 'similarity_score': 1690.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': '0e1c7a74f29110909e948429c4cb7d54478db5e94b33a5e410a01f6889fba343', 'reference_genome_sha256': '6c5446f8d6c49cc154ba40e711918502ab7c9feb4786c9568b8fa089667272ab', 'reference_last_25_aa': 'QTISLPQVAETNGIVACMPYEINTQ', 'reference_first_20_aa': 'MADSTTMDHDGRGTKRKREA'}
+target            0 MADSTTMDHDGRGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKGNH
+                  0 ||||||||||||||||||||--..|||||.||||||||||||||||||||||||.|||||
+query             0 MADSTTMDHDGRGTKRKREA--DEGSGQGVGKGNSNAVKEGYGPNITEMVPRNIFNKGNH
+
+target           60 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVALG
+                 60 ||||||||||||||||||||||||||||||||||||||||||.||||||||.||||||||
+query            58 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIENNQSINIMRALNAVALG
+
+target          120 VTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAATGP
+                120 |||||||||||||.|||||||||||||||||||||||||||||||||||||||.||||||
+query           118 VTWIKGEITFEVYSVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLATVAATGP
+
+target          180 LAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYLIP
+                180 ||||||||.|||..|||||||||||||||||||.||||.|||||||.|||..||||.|||
+query           178 LAQQTTQTLLFNSHNDRYTKYELPQRNQYTREINFQQLTNNYMWRPLDISNETNFRSLIP
+
+target          240 MAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETGFM
+                240 |.||||||||.|.||||||||||||..|||||.||||||||||||||.||||||||||||
+query           238 MSEGVYTTTSPNLRQTEFTDETTAYDMSGATTKQTLFRNRTSYPRMHIAQPQVPDETGFM
+
+target          300 KFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT-
+                300 |||||||||||||||.||.|||.|..||.||||||..|||||.|.|||.||||||.|-
+query           298 KFRYQVRMSTKLHLNFHMLPDYGTYKNLDYMNRQTISLPQVAETNGIVACMPYEINTQ
+
+target          357
+                358
+query           356
+
+
+NC_004285.1 {'nucleotide_accession': 'NC_004285.1', 'description': 'Aedes albopictus densovirus 2 DNA', 'protein_accession': 'NP_694829.3', 'annotated_product': 'hypothetical protein', 'protein_length_aa': 363, 'reference_cds_start': 2575, 'reference_cds_end_including_stop': 3666, 'reference_start_triplet': 'GGA', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[<2574:3666](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 323, 'alignment_columns': 366, 'paired_residues': 354, 'gap_columns': 12, 'identity_percent_all_columns': 88.251366, 'identity_percent_paired_residues': 91.242938, 'query_residues_paired': 354, 'query_coverage_paired_percent': 99.159664, 'reference_coverage_paired_percent': 97.520661, 'similarity_score': 1688.0, 'reference_status': 'fuzzy N-terminal annotation; exclude from intact-ORF benchmark', 'reference_protein_sha256': '84f08ac14f9d11f0c90ed682bfe1006af7b133e66a08aca3328d24ca06772d22', 'reference_genome_sha256': 'e3d728f2a3ef20bb29f5c7337619616dbefc79c098e49e3dc0574cd1ee66502f', 'reference_last_25_aa': 'QTILLPQVAETNGIVACMPYEINTQ', 'reference_first_20_aa': 'GSKTRSRGMADSTTMEHDGR'}
+target            0 --------MADSTTMDHDGRGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPR
+                  0 --------|||||||.||||||||||||.|--|||||.||||||||||||||||||||||
+query             0 GSKTRSRGMADSTTMEHDGRGTKRKREADG--GSGQGVGKGNSNAVKEGYGPNITEMVPR
+
+target           52 NILNKGNHTIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMK
+                 60 ||.|||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            58 NIFNKGNHTIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMK
+
+target          112 ALNAVALGVTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNL
+                120 |||||||||||||||||||||.||||||||||||||||||||||||||||||||||||||
+query           118 ALNAVALGVTWIKGEITFEVYSVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNL
+
+target          172 AAVAATGPLAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAV
+                180 ..||||||||||||||.|||..|||||||||||||||||||.||||.|||||||.|||..
+query           178 ETVAATGPLAQQTTQTLLFNSHNDRYTKYELPQRNQYTREINFQQLTNNYMWRPLDISKE
+
+target          232 TNFRYLIPMAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQ
+                240 ||||.||||.||||-|.|.|.||||||.|||.|||||||||||||||||||||||.||||
+query           238 TNFRSLIPMSEGVY-TKSENLRQTEFTYETTTYATSGATTRQTLFRNRTSYPRMHIAQPQ
+
+target          292 VPDETGFMKFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMP
+                300 |||||||||||||||||||||||.||||||||.||||||.|||.||||||.|.|||.|||
+query           297 VPDETGFMKFRYQVRMSTKLHLNFHMYPDYATNNNLEYMHRQTILLPQVAETNGIVACMP
+
+target          352 YEIKT- 357
+                360 |||.|- 366
+query           357 YEINTQ 363
+
+
+AY605055.1 {'nucleotide_accession': 'AY605055.1', 'description': 'Haemagogus equinus densovirus nonstructural protein 1, nonstructural protein 2, and capsid protein genes, complete cds', 'protein_accession': 'AAT35225.1', 'annotated_product': 'capsid protein', 'protein_length_aa': 356, 'reference_cds_start': 2540, 'reference_cds_end_including_stop': 3610, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2539:3610](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 326, 'alignment_columns': 358, 'paired_residues': 355, 'gap_columns': 3, 'identity_percent_all_columns': 91.061453, 'identity_percent_paired_residues': 91.830986, 'query_residues_paired': 355, 'query_coverage_paired_percent': 99.439776, 'reference_coverage_paired_percent': 99.719101, 'similarity_score': 1733.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': '605e15d35381a5f52f6186e72ee2e67f61c369d89c7379b56aa644fd43f7110d', 'reference_genome_sha256': 'e535169c8156402c7405ce3c130d818b6a158ceac9a47fe7ac8d14e06fa9b26e', 'reference_last_25_aa': 'QTILLPEVAATNGIVACMPYEINTQ', 'reference_first_20_aa': 'MADSTTMDHDGRGTKRKREA'}
+target            0 MADSTTMDHDGRGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKGNH
+                  0 ||||||||||||||||||||.|--|||||.|||||||||||||||||||.||||.|||||
+query             0 MADSTTMDHDGRGTKRKREADG--GSGQGVGKGNSNAVKEGYGPNITEMIPRNIFNKGNH
+
+target           60 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVALG
+                 60 ||||||||||||||||||||||||||||||||||||||||||..||||||||||||||||
+query            58 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIASNQSINIMKALNAVALG
+
+target          120 VTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAATGP
+                120 |||||||||||||||||||||||||||||||||||||||||||||||||||||.||||||
+query           118 VTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLATVAATGP
+
+target          180 LAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYLIP
+                180 ||||||||.||||.|||||||||||||||||||.||||.|||||||.|||||.|||.|||
+query           178 LAQQTTQTLLFNAHNDRYTKYELPQRNQYTREINFQQLTNNYMWRPLDISAVSNFRSLIP
+
+target          240 MAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETGFM
+                240 |.|||||||..|.||||||.||||||||||||.|||||||||||||||||||||||||.|
+query           238 MSEGVYTTTTTNLRQTEFTYETTAYATSGATTKQTLFRNRTSYPRMHLAQPQVPDETGYM
+
+target          300 KFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT-
+                300 |||||||||||||||.||||||||.||||||.|||.|||.||||.|||.||||||.|-
+query           298 KFRYQVRMSTKLHLNFHMYPDYATNNNLEYMHRQTILLPEVAATNGIVACMPYEINTQ
+
+target          357
+                358
+query           356
+
+
+NC_012636.1 {'nucleotide_accession': 'NC_012636.1', 'description': 'Aedes aegypti densovirus 2 strain 0814616, complete genome', 'protein_accession': 'YP_002854231.1', 'annotated_product': 'capsid protein', 'protein_length_aa': 358, 'reference_cds_start': 2561, 'reference_cds_end_including_stop': 3637, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2560:3637](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 278, 'alignment_columns': 359, 'paired_residues': 356, 'gap_columns': 3, 'identity_percent_all_columns': 77.437326, 'identity_percent_paired_residues': 78.089888, 'query_residues_paired': 356, 'query_coverage_paired_percent': 99.719888, 'reference_coverage_paired_percent': 99.441341, 'similarity_score': 1499.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': '60dd41dac173706eeb7a388159e9391dc6808bbfd56234b74a3ffc4a147402ad', 'reference_genome_sha256': '57bb6490dcb3f05612735bb8bf002cca3cefc2c5e469c6ac2a677dfb42adac78', 'reference_last_25_aa': 'RQVLELPEVTATNGVVTCMPYEIKT', 'reference_first_20_aa': 'MADSTSMDHDGEQRGTKRKR'}
+target            0 MADSTTMDHDG--RGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKG
+                  0 |||||.|||||--|||||||-.||..|||.||||||||.||||||||.|||.||||.|||
+query             0 MADSTSMDHDGEQRGTKRKR-GAGAGGSGAGIGKGNSNSVKEGYGPNMTEMIPRNIMNKG
+
+target           58 NHTIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVA
+                 60 |||..|.||.|||||||.|.|||||||||||||||.|||||..|..|..||||||||.||
+query            59 NHTVLHTVKQQKYLDFNFVSNQNPYIIPYQTAGFWASMWDQGEIESNNTINIMKALNKVA
+
+target          118 LGVTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAAT
+                120 |||||||||||||||.||||||||||||||||||||||||||||||||||||.|...|||
+query           119 LGVTWIKGEITFEVYAVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFGLTSAAAT
+
+target          178 GPLAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYL
+                180 ||||||||||.|||.||||||||||||||||||.|.||.|.|||||.|.||....|||.|
+query           179 GPLAQQTTQTLLFNKNNDRYTKYELPQRNQYTRTIDFQELTNNYMWKPTDINEEANFRRL
+
+target          238 IPMAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETG
+                240 |||.||||||..|.....|.|....|.||||.||..|||||||||||||.||||||||||
+query           239 IPMSEGVYTTANATSKMSELTQQNSAWATSGKTTQGTLFRNRTSYPRMHVAQPQVPDETG
+
+target          298 FMKFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT
+                300 .|||||||||||||.|..||.|||......|||.||.|.||.|.||.|.|.||||||||
+query           299 YMKFRYQVRMSTKLYLIFHMLPDYGSSTQTEYMHRQVLELPEVTATNGVVTCMPYEIKT
+
+target          357
+                359
+query           358
+
+
+NC_011317.1 {'nucleotide_accession': 'NC_011317.1', 'description': 'Anopheles gambiae densonucleosis virus, complete genome', 'protein_accession': 'YP_002265408.1', 'annotated_product': 'viral capsid protein', 'protein_length_aa': 356, 'reference_cds_start': 2648, 'reference_cds_end_including_stop': 3718, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2647:3718](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 280, 'alignment_columns': 359, 'paired_residues': 354, 'gap_columns': 5, 'identity_percent_all_columns': 77.994429, 'identity_percent_paired_residues': 79.096045, 'query_residues_paired': 354, 'query_coverage_paired_percent': 99.159664, 'reference_coverage_paired_percent': 99.438202, 'similarity_score': 1523.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': '74f31e59fa8be49ffd59e9369c07046213a121b03f07cd8d5f32bd983c2aa7e7', 'reference_genome_sha256': 'd289ec17b73f105c0280d339fc7931938842aa59899bd0f8a4976e182a3a2361', 'reference_last_25_aa': 'RQVLELPEVTARGGVVTCMPYEIKT', 'reference_first_20_aa': 'MADSTSMDHDGEQRGTKRKR'}
+target            0 MADSTTMDHDG--RGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKG
+                  0 |||||.|||||--|||||||---|..|||.||||||||.||||||||.|||.||||.|||
+query             0 MADSTSMDHDGEQRGTKRKR---GAEGSGAGIGKGNSNSVKEGYGPNMTEMIPRNIMNKG
+
+target           58 NHTIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVA
+                 60 |||..|.||.|||||||.|.|||||||||||||||.|||||..|..|..||||||||.||
+query            57 NHTVLHTVKQQKYLDFNFVSNQNPYIIPYQTAGFWASMWDQGEIESNNTINIMKALNRVA
+
+target          118 LGVTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAAT
+                120 |||||||||||||||.||||||||||||||||||||||||||||||||||||.|...|||
+query           117 LGVTWIKGEITFEVYSVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFGLTSAAAT
+
+target          178 GPLAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYL
+                180 ||||||||||.|||.||||||||||||||||||||.||.|.|||||||.||....|||.|
+query           177 GPLAQQTTQTLLFNKNNDRYTKYELPQRNQYTREINFQKLTNNYMWRPTDINEEANFRRL
+
+target          238 IPMAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETG
+                240 |||.|||||...||....|.|....|.||||.||..|||||||||||||.||||||||||
+query           237 IPMSEGVYTSSNANSKASELTQQNSAWATSGKTTQGTLFRNRTSYPRMHVAQPQVPDETG
+
+target          298 FMKFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT
+                300 .|||||||||||||.|..|.||||....|.|||.||.|.||.|.|.||.|.||||||||
+query           297 YMKFRYQVRMSTKLYLEFHLYPDYGSSTNMEYMQRQVLELPEVTARGGVVTCMPYEIKT
+
+target          357
+                359
+query           356
+
+
+MW736898.1 {'nucleotide_accession': 'MW736898.1', 'description': 'Aedes vexans densovirus isolate Koltsovo/AVD/2019, complete genome', 'protein_accession': 'UTQ11534.1', 'annotated_product': 'capsid protein', 'protein_length_aa': 358, 'reference_cds_start': 2570, 'reference_cds_end_including_stop': 3646, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2569:3646](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 286, 'alignment_columns': 359, 'paired_residues': 356, 'gap_columns': 3, 'identity_percent_all_columns': 79.665738, 'identity_percent_paired_residues': 80.337079, 'query_residues_paired': 356, 'query_coverage_paired_percent': 99.719888, 'reference_coverage_paired_percent': 99.441341, 'similarity_score': 1543.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': '39d210bed6997c29af4acb8078f55cea9017033145387dde0eb4bcf7ff1dd90f', 'reference_genome_sha256': 'bccd72370581689ce15f790c8d6d385541f82131f3ddfc4d1f9d3eccfc97e1a4', 'reference_last_25_aa': 'RQVLELPEVTATGGVVTCMPYEIKT', 'reference_first_20_aa': 'MADSTSMDHDGEQRGTKRKR'}
+target            0 MADSTTMDHDG--RGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKG
+                  0 |||||.|||||--|||||||.-||..|||.|||||.||.||||||||..|||||||.|||
+query             0 MADSTSMDHDGEQRGTKRKRD-AGAGGSGAGIGKGTSNYVKEGYGPNMNEMVPRNIQNKG
+
+target           58 NHTIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVA
+                 60 |.|.||.||.||||||||||||||||.||||||||.|||||.||..|..||||||||.|.
+query            59 NQTVYHIVKQQKYLDFNYVTNQNPYIVPYQTAGFWASMWDQNDIAANNTINIMKALNNVS
+
+target          118 LGVTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAAT
+                120 .||||||||||||||.|||||||||||||||||||||||||||||.||||||.|...|||
+query           119 VGVTWIKGEITFEVYAVTRQRLLTGTTNQTTWDFETSQNMFIADANREPENFSLTSAAAT
+
+target          178 GPLAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYL
+                180 ||||||||||.||||||||||||||||||||.||..||||.|||||.|.||||.||||.|
+query           179 GPLAQQTTQTLLFNANNDRYTKYELPQRNQYKREYDFQQLTNNYMWKPTDISATTNFRRL
+
+target          238 IPMAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETG
+                240 |||||||||||.|.....|.|....||||||.||...||||||||||||.||||||||||
+query           239 IPMAEGVYTTTAATSKMAELTQQKNAYATSGKTTEASLFRNRTSYPRMHMAQPQVPDETG
+
+target          298 FMKFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT
+                300 .|||||||||||||||..|.||||.|..|.|||.||.|.||.|.||||.|.||||||||
+query           299 YMKFRYQVRMSTKLHLVFHLYPDYSTSTNIEYMGRQVLELPEVTATGGVVTCMPYEIKT
+
+target          357
+                359
+query           358
+
+
+KX603698.1 {'nucleotide_accession': 'KX603698.1', 'description': 'Aedes albopictus densovirus 5 strain GZ05, complete genome', 'protein_accession': 'APA19413.1', 'annotated_product': 'VP protein', 'protein_length_aa': 358, 'reference_cds_start': 2560, 'reference_cds_end_including_stop': 3636, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2559:3636](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 304, 'alignment_columns': 359, 'paired_residues': 356, 'gap_columns': 3, 'identity_percent_all_columns': 84.679666, 'identity_percent_paired_residues': 85.393258, 'query_residues_paired': 356, 'query_coverage_paired_percent': 99.719888, 'reference_coverage_paired_percent': 99.441341, 'similarity_score': 1631.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': 'c21be8c5a560c48048aa8f0a82ce8224ed963b3cfd79d125d23d5fd90d9961a9', 'reference_genome_sha256': '66f75cfab3983a1cf9fead79fef28af1b8d6bb538501db9f95e198a81daa5ebe', 'reference_last_25_aa': 'RQVLELPEVAATGGVVTCMPYEIKT', 'reference_first_20_aa': 'MADSTTMDHDGEQRGTKRKR'}
+target            0 MADSTTMDHDG--RGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKG
+                  0 |||||||||||--|||||||.-||..|||.|||||.||.||||||||.||||||||||||
+query             0 MADSTTMDHDGEQRGTKRKRD-AGAGGSGAGIGKGASNYVKEGYGPNMTEMVPRNILNKG
+
+target           58 NHTIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVA
+                 60 |||.|||||.|||||||||||||||||||||||||.|||||||||.|.|||||||||.|.
+query            59 NHTVYHVVKQQKYLDFNYVTNQNPYIIPYQTAGFWASMWDQTDIGSNNSINIMKALNNVS
+
+target          118 LGVTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAAT
+                120 |||||||||||||||.|||||||||||||||||||||||||||||||||||||||..|||
+query           119 LGVTWIKGEITFEVYSVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLATAAAT
+
+target          178 GPLAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYL
+                180 ||||||||||.||||||||||||||||||||||||.||||.|||||.|.||||..|||.|
+query           179 GPLAQQTTQTLLFNANNDRYTKYELPQRNQYTREINFQQLTNNYMWKPLDISAAANFRRL
+
+target          238 IPMAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETG
+                240 ||||||||||..|....||.|..||||||||.||..|||||||||||||.||||||||||
+query           239 IPMAEGVYTTSNATSKMTELTNQTTAYATSGKTTQATLFRNRTSYPRMHMAQPQVPDETG
+
+target          298 FMKFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT
+                300 .|||||||||||||||..|.||||.|..|.|||.||.|.||.||||||.|.||||||||
+query           299 YMKFRYQVRMSTKLHLEFHLYPDYGTSTNIEYMQRQVLELPEVAATGGVVTCMPYEIKT
+
+target          357
+                359
+query           358
+
+
+KM975734.1 {'nucleotide_accession': 'KM975734.1', 'description': 'Mosquito densovirus HB-3, partial genome', 'protein_accession': 'AJI02599.1', 'annotated_product': 'capsid protein', 'protein_length_aa': 356, 'reference_cds_start': 2377, 'reference_cds_end_including_stop': 3447, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[2376:3447](+)', 'reference_source': 'GenBank CDS /translation', 'identical_aa': 292, 'alignment_columns': 359, 'paired_residues': 354, 'gap_columns': 5, 'identity_percent_all_columns': 81.337047, 'identity_percent_paired_residues': 82.485876, 'query_residues_paired': 354, 'query_coverage_paired_percent': 99.159664, 'reference_coverage_paired_percent': 99.438202, 'similarity_score': 1572.5, 'reference_status': 'intact annotated ATG-to-stop capsid CDS', 'reference_protein_sha256': 'e4261f4288b22fe8783bb679a099bc4076f85a628cbc485ce5b9702e87b0f3ab', 'reference_genome_sha256': 'f0ad05308121aed26da527507fb9c759d3c2c30b9af5e7923b2f28fc981d4bac', 'reference_last_25_aa': 'RQTLELPQVTATGGVVTCMPYEMKT', 'reference_first_20_aa': 'MADSTTMDHDGEHRGTKRKR'}
+target            0 MADSTTMDHDG--RGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKG
+                  0 |||||||||||--|||||||||---.||||||||||||.|||||||||.||.||||.|||
+query             0 MADSTTMDHDGEHRGTKRKREA---GGSGQGIGKGNSNSVKEGYGPNIQEMIPRNIFNKG
+
+target           58 NHTIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVA
+                 60 |...||.||.|||||||||.|||||||||||||||.||||||||.||.|||||||||..|
+query            57 NQNVYHIVKQQKYLDFNYVSNQNPYIIPYQTAGFWASMWDQTDIANNNSINIMKALNNIA
+
+target          118 LGVTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAAT
+                120 .||.|||||||||||.|||||||||||||||||||||||||||||||||||||||..|||
+query           117 VGVSWIKGEITFEVYAVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLASAAAT
+
+target          178 GPLAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYL
+                180 |||||||||||||||||||||||||||||.|||||.||||.|||||...||||.||||.|
+query           177 GPLAQQTTQTQLFNANNDRYTKYELPQRNKYTREIDFQQLTNNYMWKTVDISATTNFRKL
+
+target          238 IPMAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETG
+                240 |||.|||||||.|....||.|....|.|.||.||..|.|||||||||||.||||||||||
+query           237 IPMSEGVYTTTNATSHMTELTEQKEAWAGSGKTTEATVFRNRTSYPRMHVAQPQVPDETG
+
+target          298 FMKFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT
+                300 .||||||||||||||||||.||||......||..||||.||||.||||.|.|||||.||
+query           297 NMKFRYQVRMSTKLHLNYHLYPDYMPSTSIEYLKRQTLELPQVTATGGVVTCMPYEMKT
+
+target          357
+                359
+query           356
+
+
+OZ333555.1 {'nucleotide_accession': 'OZ333555.1', 'description': 'Culex pipiens densovirus 3 strain NS9, genomic sequence', 'protein_accession': 'not assigned', 'annotated_product': 'capsid protein', 'protein_length_aa': 357, 'reference_cds_start': 2437, 'reference_cds_end_including_stop': 3510, 'reference_start_triplet': 'ATG', 'reference_terminal_triplet': 'TAA', 'reference_feature_location': '[<2436:>3614](+)', 'reference_source': 'independent ATG-to-first-stop translation; annotated CDS is fuzzy and /pseudo', 'identical_aa': 355, 'alignment_columns': 357, 'paired_residues': 357, 'gap_columns': 0, 'identity_percent_all_columns': 99.439776, 'identity_percent_paired_residues': 99.439776, 'query_residues_paired': 357, 'query_coverage_paired_percent': 100.0, 'reference_coverage_paired_percent': 100.0, 'similarity_score': 1893.0, 'reference_status': 'independently translated ATG-to-stop ORF; deposited CDS remains fuzzy and /pseudo', 'reference_protein_sha256': '83fbd604d76c4fb203ea0e9ef04bdc874ecde100a6661c86e3550da4df82de36', 'reference_genome_sha256': 'd55810dcbd626cb5634a4130e4f4a4bdb9e849aec0652e99c8db16236e712ff8', 'reference_last_25_aa': 'RQTLLLPQVATTGGIVPCMPYEIKT', 'reference_first_20_aa': 'MADSTTMDHDGRGTKRKREA'}
+target            0 MADSTTMDHDGRGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKGNH
+                  0 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query             0 MADSTTMDHDGRGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKGNH
+
+target           60 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVALG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            60 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVALG
+
+target          120 VTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAATGP
+                120 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           120 VTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAATGP
+
+target          180 LAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYLIP
+                180 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           180 LAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYLIP
+
+target          240 MAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETGFM
+                240 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query           240 MAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETGFM
+
+target          300 KFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT 357
+                300 |||||||||||||||||||||||||||||||.||||||||||.|||||||||||||| 357
+query           300 KFRYQVRMSTKLHLNYHMYPDYATANNLEYMHRQTLLLPQVATTGGIVPCMPYEIKT 357
+
+
+
+Reviewed UniProtKB/Swiss-Prot Q90187 (355 aa)
+{
+  "reference": "UniProtKB/Swiss-Prot Q90187",
+  "source_url": "https://rest.uniprot.org/uniprotkb/Q90187.txt",
+  "reference_length": 355,
+  "query_length": 357,
+  "identities": 323,
+  "alignment_columns": 358,
+  "identity_pct_allcolumns": 90.22346368715084,
+  "pair_columns": 354,
+  "gap_columns": 4,
+  "score": 1701.5,
+  "sequence_sha256": "98cb81bd40853f2db696c3a96b3e9c368573ef02fdb3c205d150389b42e363cb",
+  "note": "Reviewed 355 aa M-start capsid. GenBank NC_004285.1 CDS translates 363 aa N-terminal fuzzy start sequence. UniProt flags CAA52901.1 erroneous initiation."
+}
+target            0 MADSTTMDHDGRGTKRKREAAGGSGSGQGIGKGNSNAVKEGYGPNITEMVPRNILNKGNH
+                  0 |||||||.||||||||||||.|--|||||.||||||||||||||||||||||||.|||||
+query             0 MADSTTMEHDGRGTKRKREADG--GSGQGVGKGNSNAVKEGYGPNITEMVPRNIFNKGNH
+
+target           60 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVALG
+                 60 ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+query            58 TIYHVVKTQKYLDFNYVTNQNPYIIPYQTAGFWGSMWDQTDIGNNQSINIMKALNAVALG
+
+target          120 VTWIKGEITFEVYTVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLAAVAATGP
+                120 |||||||||||||.||||||||||||||||||||||||||||||||||||||..||||||
+query           118 VTWIKGEITFEVYSVTRQRLLTGTTNQTTWDFETSQNMFIADADREPENFNLETVAATGP
+
+target          180 LAQQTTQTQLFNANNDRYTKYELPQRNQYTREIHFQQLDNNYMWRPADISAVTNFRYLIP
+                180 ||||||||.|||..|||||||||||||||||||.||||.|||||||.|||..||||.|||
+query           178 LAQQTTQTLLFNSHNDRYTKYELPQRNQYTREINFQQLTNNYMWRPLDISKETNFRSLIP
+
+target          240 MAEGVYTTTSANVRQTEFTDETTAYATSGATTRQTLFRNRTSYPRMHLAQPQVPDETGFM
+                240 |.||||-|.|.|.||||||.|||.|||||||||||||||||||||||.||||||||||||
+query           238 MSEGVY-TKSENLRQTEFTYETTTYATSGATTRQTLFRNRTSYPRMHIAQPQVPDETGFM
+
+target          300 KFRYQVRMSTKLHLNYHMYPDYATANNLEYMNRQTLLLPQVAATGGIVPCMPYEIKT-
+                300 |||||||||||||||.||||||||.||||||.|||.||||||.|.|||.||||||.|-
+query           297 KFRYQVRMSTKLHLNFHMYPDYATNNNLEYMHRQTILLPQVAETNGIVACMPYEINTQ
+
+target          357
+                358
+query           355
+
